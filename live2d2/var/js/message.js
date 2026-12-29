@@ -464,11 +464,11 @@ if (!norunFlag) {
       $("#AIuserName").val(live2dUser);
     }
     // 获取位置
-    const landL = localStorage.getItem("historywidth");
-    const landB = localStorage.getItem("historyheight");
+    let landL = localStorage.getItem("historywidth");
+    let landB = localStorage.getItem("historyheight");
     if (landL == null || landB == null) {
-      landL = "5px";
-      landB = "0px";
+      landL = "5";
+      landB = "0";
     }
     $("#landlord").css("left", landL + "px");
     $("#landlord").css("bottom", landB + "px");
